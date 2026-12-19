@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Bilimsel araştırma. Yaklaşık 6-10 dakika sürer, isim sorulmaz.">
+<meta property="og:type" content="website"><meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Yazma Süreci Araştırması"><meta property="og:description" content="Bilimsel araştırma. Yaklaşık 6-10 dakika sürer, isim sorulmaz.">
+<meta property="og:image" content="https://ridvantekin.github.io/yazma-calismasi/kapak.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<title>Yazma Süreci Araştırması</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--desk:light-dark(#22409a,#10173a);--paper:light-dark(#fffefa,#1b2038);--ink:light-dark(#171c33,#eef0fa);--soft:light-dark(#525a78,#aeb5d2);--rule:light-dark(#d3def3,#303a60);--red:light-dark(#c9182b,#ff7a86);--btn:light-dark(#22409a,#a9bcff);--note:light-dark(#ffe98a,#4a4014);--bt:light-dark(#fff,#10173a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--desk);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{line-height:1.12;margin:0 0 10px;text-wrap:balance}h2{font-size:27px}p{margin:0 0 14px}
+small{font-size:14px;color:var(--soft)}
+button{font:600 17px Figtree,system-ui,sans-serif;min-height:48px;padding:10px 22px;border-radius:8px;border:2px solid var(--btn);background:var(--btn);color:var(--bt);cursor:pointer}
+button.alt{background:none;color:var(--btn)}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header,main{max-width:700px;margin:auto;padding-inline:16px}header{color:#fff;padding-block:18px 12px}
+h1{font-size:32px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sw{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-weight:600}.sw input{width:24px;height:24px;accent-color:#ffd83d}
+#bar{display:flex;gap:6px;margin-top:8px}#bar i{flex:1;height:6px;border-radius:3px;background:#ffffff40}#bar i.on{background:#fff}
+main section{background:var(--paper);border-radius:6px;padding:24px clamp(18px,5vw,40px) 28px;margin-bottom:16px}
+.do{font-size:19px;font-weight:600}.note{background:var(--note);border-radius:3px;padding:16px 18px;margin-bottom:32px}.note b{display:block}.note p:last-child{margin:0}
+body.off .note,body.off .res{display:none}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+ol{margin:0 0 8px;padding-left:1.3em}ol li{margin-bottom:8px}
+textarea{width:100%;min-height:198px;border:0;border-block:1px solid var(--rule);padding:0 2px;color:var(--ink);font:17px/32px Figtree,system-ui,sans-serif;resize:vertical;background:repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px) local}
+</style>
+<style>
+.msg{border:2px solid var(--btn);border-radius:4px 18px 18px;padding:14px 18px;margin-bottom:8px;font-size:18px}.msg b{display:block;font-size:15px;color:var(--btn)}.msg small{display:block;margin-bottom:10px;font-weight:700;font-size:16px;line-height:1.35;color:inherit}.msg.t{border-color:var(--red)}.msg.t b{color:var(--red)}.msg ol{margin:6px 0 0}
+.me{background:light-dark(#e9eefb,#2a3257);border-radius:18px 18px 4px 18px;padding:12px 16px;margin:0 0 14px 12%;overflow-wrap:anywhere;white-space:pre-wrap}.me b{display:block;font-size:15px}
+.err{color:var(--red);font-weight:600;margin:12px 0 0}.err:empty{margin:0}.miss legend{color:var(--red)}
+fieldset{border:0;border-top:1px solid var(--rule);margin:0;padding:16px 0}legend{float:left;width:100%;font-weight:600;margin-bottom:10px;padding:0}
+.sc{clear:both;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}.sc.z{gap:2px}
+.sc label{position:relative;display:grid;place-items:center;text-align:center;line-height:1.15;min-height:48px;border:2px solid var(--rule);border-radius:8px;cursor:pointer;font-weight:600;font-size:15px;padding:4px}.sc.z label{border-width:1px;border-radius:5px;padding:0;font-size:16px;border-color:var(--soft)}
+.sc input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}.sc label:has(:checked){background:var(--btn);border-color:var(--btn);color:var(--bt)}.sc label:has(:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+.ends{display:flex;justify-content:space-between;font-size:14px;color:var(--soft);margin-top:5px}
+.ok{display:flex;gap:12px;align-items:flex-start;cursor:pointer;font-weight:600;margin-top:16px;padding:6px 0}.ok input,.ck input{width:24px;height:24px;flex:none;accent-color:var(--btn)}
+ul{margin:0 0 14px;padding-left:1.2em}ul li{margin-bottom:7px}
+details{border:1px solid var(--rule);border-radius:8px;padding:0 14px;margin-bottom:10px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;justify-content:space-between}summary::after{content:'+';font-size:24px;color:var(--btn)}details[open] summary::after{content:'−'}details .msg{margin-bottom:14px}
+#uni{width:100%!important}#yas,#uni{width:110px;min-height:48px;border:2px solid var(--rule);border-radius:8px;background:none;color:var(--ink);font:600 18px Figtree,system-ui,sans-serif;padding:6px 12px;clear:both;display:block}
+.tamam{background:light-dark(#e3f4e6,#1f3b28);border-radius:8px;padding:14px 16px;font-weight:600;font-size:18px}.ck label{display:flex;gap:12px;align-items:center;min-height:46px;cursor:pointer}.big{font-size:60px;font-weight:700;line-height:1;color:var(--red);margin:10px 0 6px}
+dl{margin:16px 0 0}dl div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--rule);padding:10px 0}dd{margin:0;font-weight:700;text-align:right;overflow-wrap:anywhere}
+blockquote{margin:0 0 14px;color:var(--soft);white-space:pre-wrap;overflow-wrap:anywhere}
+.gr{display:grid;gap:10px}.gr button{text-align:left;font-weight:400;line-height:1.35;padding:12px 14px}.gr b{display:block}.gr button[aria-current=true]{background:var(--btn);color:var(--bt)}
+</style>
+<header><div class="top"><span id="st" aria-live="polite"></span></div><div id="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></header>
+<main>
+<section id="s0"><h1>Yazma Süreci Araştırması</h1><p>Kısa bir yazı yazacak, yazına gelen yorumu okuyacak ve birkaç soruya cevap vereceksin.</p>
+<ul><li>Yaklaşık 6-10 dakika sürer.</li><li>Katılım gönüllüdür. İstediğin an sayfayı kapatıp bırakabilirsin.</li><li>Adını, numaranı ya da e-postanı sormuyoruz.</li><li>Cevapların isimsiz olarak Google E-Tablolar hizmetinde saklanır ve yalnızca bilimsel amaçla kullanılır.</li><li>Çalışmayla ilgili bazı ayrıntıları, cevapları etkilememesi için sonda açıklayacağız.</li></ul>
+<p style="margin:16px 0 0">Başla düğmesine basarak 18 yaşından büyük bir üniversite öğrencisi olduğunu ve gönüllü katıldığını onaylamış olursun.</p>
+<div class="row"><button id="b0">Başla</button></div><p id="e0" role="alert" class="err"></p>
+<p style="margin:20px 0 0;border-top:1px solid var(--rule);padding-top:14px"><b>Araştırmacı:</b> Öğr. Gör. Rıdvan TEKİN<br><b>E-posta:</b> <a href="mailto:ridvantekin483@gmail.com" style="color:var(--btn);overflow-wrap:anywhere">ridvantekin483@gmail.com</a></p><p style="margin:10px 0 0"><small id="kun"></small></p></section>
+<section id="s1" hidden><h2>Yazını yaz</h2><p>Türk Dili dersini aldığını düşün. Hocan sana kısa bir tanıtım yazısı ödevi verdi:<b style="display:block;margin-top:8px;font-size:20px">En sevdiğin yeri tanıt.</b></p><p>Bu senin <b>ilk taslağın</b>. Hocan taslağını okuyup neler ekleyebileceğini söyleyecek, sonra yazının son halini göndereceksin.</p><p>Üç soruya birer cümleyle cevap ver:</p><ol><li>Neresi?</li><li>Ne zaman gidersin?</li><li>Neden seviyorsun?</li></ol><p class="do">Amaç: Okuyan orayı gözünde canlandırsın ve gitmek istesin.</p>
+<textarea id="t1" aria-label="İlk taslağın"></textarea><p style="margin:8px 0 0"><small id="n1" aria-live="polite"></small></p><div class="row"><button id="b1"></button><button class="alt" data-bk>Geri</button></div></section>
+<section id="s2" hidden><h2 id="h2"></h2><p id="p2"></p><div class="me"><b>Senin taslağın</b><span id="q"></span></div><div id="m1"></div><div class="row"><button id="b2">Taslağı hocana ver</button><button class="alt" data-bk>Geri</button></div></section>
+<section id="s3" hidden><h2>Kendi hocanın yorumu</h2><p>Taslağını hocana verdin. Ertesi gün şu yorumu yazdı:</p><div id="m2"></div><div class="row"><button id="b3">Devam et</button><button class="alt" data-bk>Geri</button></div><p style="margin:12px 0 0"><small>Devam edince önceki sayfalara dönemezsin.</small></p></section>
+<section id="s4" hidden><h2 id="h4"></h2><p id="p4"></p><details id="dt"><summary>Hocanın yorumunu tekrar oku</summary><div id="m3"></div></details><div id="qs"></div><div class="row"><button id="b4">Devam et</button><button class="alt" data-bk id="bk4">Geri</button></div><p id="e4" role="alert" class="err"></p></section>
+<section id="s7" hidden><h2>Şimdi karar senin</h2><p class="do">Yazını düzeltebilir ya da hiç dokunmadan gönderebilirsin.</p><p>Hocanın önerileri:</p><ol id="on"></ol><textarea id="t2" aria-label="Yazının son hali"></textarea><div class="row"><button id="b7">Son halini gönder</button></div><p style="margin:12px 0 0"><small>Gönderdikten sonra geri dönemezsin.</small></p></section>
+<section id="s8" hidden><h2>Son birkaç soru</h2><div id="qz"></div><div class="row"><button id="b8">Bitir</button></div><p id="e8" role="alert" class="err"></p></section>
+<section id="s9" hidden><h2>Teşekkürler, bitti</h2><p class="tamam">✓ Cevapların kaydedildi. Aşağıyı oku, sonra Tamam düğmesine bas.</p><p><b>Okuduğun yorumları gerçek bir hoca, arkadaş ya da yapay zeka yazmadı.</b> Araştırmacılar önceden hazırladı ve herkese aynı eleştiri gösterildi. Yani eleştiri, senin yazının gerçek bir değerlendirmesi değildi.</p><p>Merak ettiğimiz şu: Eleştiriden önce övgü almak ve bu övgünün yapay zekadan ya da bir arkadaştan gelmesi, eleştiriye verdiğimiz tepkiyi değiştiriyor mu? Bunu baştan söyleseydik cevapların etkilenebilirdi.</p><p>Katılımcı kodun: <b id="kod"></b>. Verinin çalışmadan çıkarılmasını istersen bu kodu araştırmacıya yazabilirsin<span id="ile"></span>.</p><p style="margin:0">Çalışmayı başkalarına gönderirsen lütfen konusunu söyleme.</p><div class="row"><button id="b9">Tamam</button></div></section>
+<section id="s12" hidden><h2>Teşekkür ederiz</h2><p style="margin:0">İşlemin tamamlandı. Bu sekmeyi kapatabilirsin.</p></section>
+</main>
+<script>{
+const $=i=>document.getElementById(i),
+G=[['Övgü yok','Doğrudan hoca eleştiriyor'],['Önce sınıf arkadaşı övüyor','Sonra hoca eleştiriyor'],['Önce yapay zeka övüyor','Sonra hoca eleştiriyor']],
+PR='Taslağını beğendim. Çok güzel bir yer seçmişsin, orayı ne kadar sevdiğin belli oluyor. Seni tebrik ederim!',
+ON='<li>Orada gördüğün ya da duyduğun bir ayrıntı ekle.</li><li>Orada yaşadığın kısa bir anı ekle.</li><li>Sonuna okuyanı oraya davet eden bir cümle ekle.</li>',
+CR='<div class="msg t"><b>Hocan</b><small>Bu yorumu kendi hocan yazdı. Yalnızca senin taslağını okudu.</small>İçerik eksik kalmış. Orayı gözümde tam canlandıramadım, gitme isteği de duymadım. Son halinde şunları ekle:<ol>'+ON+'</ol></div>',
+PRE=[['Taslağını bir kez daha oku','Hocana vermeden önce taslağını kendin bir kez daha okudun.',''],
+['Sınıf arkadaşının yorumu','Hocana vermeden önce taslağını bir sınıf arkadaşına okuttun. Şunu yazdı:','<div class="msg"><b>Sınıf arkadaşın</b><small>Bu yorumu bir sınıf arkadaşın yazdı.</small>'+PR+'</div>'],
+['Yapay zekanın yorumu','Hocana vermeden önce taslağını bir yapay zeka programına okuttun. Şunu yazdı:','<div class="msg"><b>Yapay zeka</b><small>Bu yorumu bir yapay zeka programı yazdı.</small>'+PR+'</div>']],
+M=[['A1','Bu yorumdan memnunum.','Y'],['Y1','Bu yorumu yararlı buluyorum.','Y'],['K1','Bu yorumu kabul ediyorum.','Y'],['I1','Performansımı geliştirmeye istekliyim.','I'],['A2','Bu yorumu adil buluyorum.','Y'],['Y2','Bu yorumun bana yardımcı olduğunu düşünüyorum.','Y'],
+['K2','Bu yorumun doğruluğundan şüphe duyuyorum.','Y',1],['I2','Yazımı düzeltmek için çok çaba harcamaya istekliyim.','I'],['A3','Bu yorumu haklı buluyorum.','Y'],['Y3','Bu yorum bana çok destek sağlıyor.','Y'],['K3','Bu yorumu reddediyorum.','Y',1],['I3','Başka yazı düzeltme ödevleri üzerinde de çalışmaya istekliyim.','I'],
+['D4','İncinmiş','N'],['D1','Memnun','P'],['D5','Kızgın','N'],['D2','Özgüvenli','P'],['D6','Hayal kırıklığına uğramış','N'],['D3','Başarılı','P']],
+Z=[['kim','Hocandan önce taslağına kim yorum yaptı?',['Kimse','Sınıf arkadaşım','Yapay zeka','Emin değilim'],2],['sam','Bu ilk yorum sana ne kadar samimi geldi?',0],['yas','Yaşın',-1],['cin','Cinsiyetin',['Kadın','Erkek','Belirtmek istemem'],3],['sin','Kaçıncı sınıftasın?',['Hazırlık','1','2','3','4 ve üstü'],3],['yz','Yapay zekayı ne sıklıkla kullanıyorsun?',['Hiç','Ayda birkaç kez','Haftada birkaç kez','Her gün'],2],['uni','Hangi üniversitede okuyorsun? (İstersen boş bırak)',-2],['once','Bu çalışmaya daha önce katılmış mıydın?',['Hayır','Evet'],2],['oz','Soruları okuyarak mı cevapladın? Dürüst cevabın sana hiçbir şey kaybettirmez.',['Evet, verim kullanılabilir','Hayır, kullanmayın'],2]],
+KS=1;
+const kod=()=>Array.from({length:8},()=>'ACDEFHJKLMNPRTUVXY34679'[Math.floor(Math.random()*23)]).join('');
+const fresh=g=>({v:1,step:0,g:crypto.getRandomValues(new Uint32Array(1))[0]%3,yap:0,yaz:0,t1s:0,bas:0,t1:'',t2:'',sent:false,ed:false,t0:0,sec:0,a:{},z:{},c:[false,false,false],kod:kod(),sil:false,onam:false});let S=fresh();
+const API='https://script.google.com/macros/s/AKfycbz6wldahmMmFeJdWd0er0Fu3Wr2X0-fFEZ9MuANwqj1WO_VEJL0GuLRkobKY90MAiqq1A/exec';
+const AY={etik:'',iletisim:'ridvantekin483@gmail.com',kaynak:(new URLSearchParams(location.search).get('k')||'link').replace(/[^a-zA-Z0-9_-]/g,'').slice(0,20)},LS='yazma-calismasi';
+const sakla=()=>{try{S.step===9||!S.step?localStorage.removeItem(LS):localStorage.setItem(LS,JSON.stringify({z:Date.now(),S}))}catch(e){}};
+const cagir=async(is,d,kez)=>{for(let n=kez;;n--){try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({is,d})});const j=await r.json();if(j&&j.ok===true)return true;throw new Error(j&&j.hata||'yanit')}catch(e){if(n<=1)throw e;await new Promise(t=>setTimeout(t,1500+Math.random()*2500))}}};
+const words=t=>t.trim().split(/\s+/).filter(Boolean);
+const ten=(n)=>`<div class="sc z" style="--n:11">${Array.from({length:11},(_,k)=>`<label><input type="radio" name="${n}" value="${k}">${k}</label>`).join('')}</div>`;
+const ends='<div class="ends"><span>Hiç katılmıyorum</span><span>Tamamen katılıyorum</span></div>';
+$('qs').innerHTML=M.map(([k,t],i)=>`<fieldset id="f-${k}" data-p="${Math.floor(i/6)}"><legend>${t}</legend>${ten(k)}${ends}</fieldset>`).join('');
+$('qz').innerHTML=Z.map(([k,t,o,n])=>`<fieldset id="f-${k}"><legend>${t}</legend>${o===0?ten(k)+'<div class="ends"><span>Hiç samimi değil</span><span>Çok samimi</span></div>':o===-1?'<input id="yas" type="number" inputmode="numeric" min="18" max="99" aria-label="Yaşın">':o===-2?'<input id="uni" maxlength="80" autocomplete="off" aria-label="Üniversiten">':`<div class="sc" style="--n:${n}">${o.map((x,j)=>`<label><input type="radio" name="${k}" value="${j}">${x}</label>`).join('')}</div>`}</fieldset>`).join('');
+$('on').innerHTML=ON;$('m2').innerHTML=$('m3').innerHTML=CR;
+const live=()=>{const n=words(S.t1).length;$('n1').textContent=S.sent?'Taslağını gönderdin, burada değiştiremezsin. Düzeltmeyi daha sonra yapabileceksin.':n<12?`En az 12 kelime yaz. Şu an ${n}.`:n>50?`En çok 50 kelime olabilir. Şu an ${n}, biraz kısalt.`:`${n} kelime, uygun.`;};
+const show=()=>{const k=S.step,sc=k>3&&k<7,p=PRE[S.g],v=k<4?k:sc?4:k-2;
+$('bar').hidden=k===9;$('s12').hidden=true;for(const i of [0,1,2,3,7,8,9])$('s'+i).hidden=i!==k;$('s4').hidden=!sc;
+$('st').textContent=k===0?'Başlangıç':k===9?'':`Adım ${v} / 6`;[...$('bar').children].forEach((e,i)=>e.className=i<v?'on':'');
+$('h2').textContent=p[0];$('p2').textContent=p[1];$('m1').innerHTML=p[2];$('t1').value=S.t1;$('t2').value=S.t2;$('t1').readOnly=S.sent;$('b1').textContent=S.sent?'Devam et':'Taslağı bitir';$('q').textContent=S.t1;$('kod').textContent=S.kod;
+if(sc){$('h4').textContent=`Hocanın yorumu hakkında (${k-3} / 3)`;$('p4').textContent=k<6?'Her cümleye ne kadar katıldığını işaretle. 0 hiç katılmıyorum, 10 tamamen katılıyorum demektir.':'Hocanın yorumundan sonra kendimi şöyle hissettim:';$('bk4').hidden=k===4;$('dt').open=false;document.querySelectorAll('#qs fieldset').forEach(f=>f.hidden=+f.dataset.p!==k-4)}
+$('f-sam').hidden=!S.g;for(const i of [0,4,8])$('e'+i).textContent='';document.querySelectorAll('.miss').forEach(e=>e.classList.remove('miss'));
+document.querySelectorAll('#qs input').forEach(e=>e.checked=String(S.a[e.name])===e.value);document.querySelectorAll('#qz input[type=radio]').forEach(e=>e.checked=String(S.z[e.name])===e.value);$('yas').value=S.z.yas??'';$('uni').value=S.z.uni??'';
+live()};
+const go=n=>{const T=Date.now();if(n===1&&!S.bas)S.bas=T;if(S.step===1&&n===2&&!S.yaz)S.yaz=Math.round((T-S.bas)/1000);if(S.step===7&&n!==7)S.sec=Math.round((Date.now()-S.t0)/1000);if(n===7){S.t0=Date.now();if(!S.ed){S.ed=true;S.t2=S.t1}}S.step=n;show();sakla();scrollTo(0,0)};
+const check=(keys,e,next)=>{const m=keys();if(!m.length)return next();if(m.length===1&&m[0]==='yas'&&S.z.yas!==undefined){$('f-yas').classList.add('miss');$(e).textContent='Bu çalışmaya 18 yaş ve üstü katılabilir. Yaşını kontrol et.';return}m.forEach(k=>$('f-'+k).classList.add('miss'));$(e).textContent=`Devam etmek için kırmızı yazılı ${m.length>1?m.length+' soruyu':'soruyu'} da cevapla.`;$('f-'+m[0]).scrollIntoView({block:'center'})};
+const seen=(k,e)=>{$('f-'+k).classList.remove('miss');if(!document.querySelector('.miss'))$(e).textContent=''};
+const pg=()=>M.slice((S.step-4)*6,(S.step-4)*6+6).map(m=>m[0]),mz=()=>Z.map(z=>z[0]).filter(k=>k!=='uni'&&(k!=='sam'||S.g)&&(k==='yas'?!(S.z.yas>=18&&S.z.yas<100):S.z[k]===undefined));
+document.querySelectorAll('[data-bk]').forEach(b=>b.onclick=()=>go(S.step-1));
+
+$('b0').onclick=()=>go(1);$('b9').onclick=()=>{$('s9').hidden=true;$('s12').hidden=false;scrollTo(0,0)};
+$('t1').oninput=e=>{S.t1=e.target.value;live();sakla()};$('t2').oninput=e=>{S.t2=e.target.value;sakla()};$('t1').onpaste=$('t2').onpaste=()=>{S.yap++};
+$('b1').onclick=()=>{const n=words(S.t1).length;if(n<12||n>50)$('t1').focus();else{const ilk=!S.sent;S.sent=true;go(2);if(ilk)cagir('basladi',{kod:S.kod,g:S.g},3).catch(()=>{})}};$('b2').onclick=()=>go(3);$('b3').onclick=()=>go(4);
+$('qs').onchange=e=>{S.a[e.target.name]=+e.target.value;sakla();seen(e.target.name,'e4')};$('b4').onclick=()=>check(()=>pg().filter(k=>S.a[k]===undefined),'e4',()=>go(S.step+1));
+$('b7').onclick=()=>go(8);
+$('qz').oninput=e=>{const t=e.target;if(t.id==='yas')S.z.yas=t.value===''?undefined:+t.value;else if(t.id==='uni')S.z.uni=t.value;else S.z[t.name]=+t.value;sakla();seen(t.id==='yas'?'yas':t.name,'e8')};
+const ad=k=>{const o=Z.find(z=>z[0]===k)[2];return o[S.z[k]]};
+$('b8').onclick=()=>check(mz,'e8',()=>{const b=$('b8');b.disabled=true;b.textContent='Kaydediliyor...';$('e8').textContent='';
+cagir('kaydet',{kod:S.kod,g:S.g,kaynak:AY.kaynak,t1:S.t1,t2:S.t2,yaz:S.yaz,sec:S.sec,top:Math.round((Date.now()-S.bas)/1000),yap:S.yap,a:S.a,z:{kim:ad('kim'),kimNo:S.z.kim,sam:S.g?S.z.sam:null,yas:S.z.yas,cin:ad('cin'),sin:ad('sin'),uni:S.z.uni||'',yz:ad('yz'),oz:ad('oz'),once:ad('once')}},5)
+.then(()=>go(9)).catch(()=>{$('e8').textContent='Cevapların kaydedilemedi. İnternetini kontrol edip yeniden Bitir düğmesine bas. Cevapların silinmedi.'}).then(()=>{b.disabled=false;b.textContent='Bitir'})});
+const bilgi=()=>{$('ile').textContent=AY.iletisim?': '+AY.iletisim:'';$('kun').textContent=AY.etik?'Etik kurul karar numarası: '+AY.etik:'DENEME SÜRÜMÜ: Etik kurul onayı alınmadı. Yalnızca araştırmacının kendi denemesi içindir, lütfen doldurmayın.';};bilgi();
+fetch(API+'?ayar=1').then(r=>r.json()).then(j=>{AY.etik=String(j.etik||'');AY.iletisim=String(j.iletisim||AY.iletisim);bilgi()}).catch(()=>{});
+try{const d=JSON.parse(localStorage.getItem(LS)||'null');if(d&&d.S&&d.S.v===1&&Date.now()-d.z<36e5)S=d.S}catch(e){}show();
+}</script></body></html>
